@@ -3,6 +3,7 @@
 [![Lean 4](https://img.shields.io/badge/Lean-v4.36.0-blue.svg)](https://lean-lang.org/)
 [![Dependencies](https://img.shields.io/badge/Dependencies-Init--only-brightgreen.svg)](DecidingPurityUndecidable.lean)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![Unsolved Science PR #4996](https://img.shields.io/badge/Unsolved%20Science-PR%20%234996-purple.svg)](https://github.com/Okidoki9903/unsolved-science/pull/4996)
 
 Machine-checked standalone pure Lean 4 (`v4.36.0`, `Init`-only, zero external imports) negative resolution of **Problem 11.12 (Deciding Purity Algorithmically)** from:
 
