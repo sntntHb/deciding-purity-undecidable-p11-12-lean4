@@ -1,0 +1,28 @@
+{
+  "title": "Formal Negative Resolution of Problem 11.12 (Pandey & Pandey, 2026): Undecidability of Cyclic Purity and RD-Purity over Polynomial Rings",
+  "description": "<p>This work resolves Problem 11.12 (<em>Deciding Purity Algorithmically</em>; FORM-20821) from R. J. Pandey and A. K. Pandey, <em>Purity in Module Theory and Its Relatives</em> (<em>Scholars Journal of Physics, Mathematics and Statistics</em> 13(10), 2026, pp. 331–349, DOI 10.36347/sjpms.2026.v13i10.002), asking whether an algorithm decides if a finitely generated submodule <em>N</em> ≤ <em>M</em> of a finitely generated module <em>M</em> over a polynomial ring over a computable field is cyclically pure or RD-pure.</p><p>We prove the answer is negative for both cyclic purity and RD-purity, already over the bivariate polynomial ring <em>R</em> = <em>K</em>(<em>H</em>)[<em>x</em>, <em>y</em>]. Letting <em>H</em> ⊆ ℕ be the diagonal halting set for Kleene partial recursive functions and <em>p</em>₀ &lt; <em>p</em>₁ &lt; … the rational primes, we construct the computable characteristic-0 field <em>K</em>(<em>H</em>) = ℚ({√<em>p</em>ₑ : <em>e</em> ∈ <em>H</em>}) via a square-root tower with Kummer independence, and a uniform family of finitely generated <em>K</em>(<em>H</em>)[<em>x</em>, <em>y</em>]-modules <em>M</em>ₙ (dimension 7) with cyclic submodules <em>N</em>ₙ ≤ <em>M</em>ₙ (dimension 3) such that <em>N</em>ₙ is cyclically pure in <em>M</em>ₙ iff <em>N</em>ₙ is RD-pure in <em>M</em>ₙ, iff <em>p</em>ₙ ∉ <em>K</em>(<em>H</em>)², iff <em>n</em> ∉ <em>H</em>. Thus no Kleene partial recursive algorithm decides either cyclic purity or RD-purity over <em>K</em>(<em>H</em>)[<em>x</em>, <em>y</em>].</p><p>The entire proof—from ℚ, primality, Kummer independence, and Kleene computability to the module constructions—is formalized in <code>DecidingPurityUndecidable.lean</code> (3,784 lines), a standalone zero-import <code>Init</code>-only Lean 4 (v4.36.0) file using only standard core axioms, paired with a stdlib-only Python suite (<code>verify_all.py</code>). Repository: https://github.com/sntntHb/deciding-purity-undecidable-p11-12-lean4.</p>",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Takeyama, Keito"
+    }
+  ],
+  "keywords": [
+    "Lean 4",
+    "formal verification",
+    "undecidability",
+    "cyclic purity",
+    "RD-purity",
+    "module theory",
+    "polynomial rings",
+    "computable algebra"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.36347/sjpms.2026.v13i10.002",
+      "relation": "references",
+      "scheme": "doi"
+    }
+  ]
+}

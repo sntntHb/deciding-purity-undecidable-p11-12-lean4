@@ -1,6 +1,6 @@
 # Undecidability of Cyclic Purity and RD-Purity (`FORM-20821`, Problem 11.12, Lean 4)
 
-[![Lean 4](https://img.shields.io/badge/Lean-v4.36.0-blue.svg)](https://lean-lang.org/)
+[![Lean 4](https://img.shields.io/badge/Lean-v4.36.0-blue.svg)](https://lean-lang.org/) [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25542622.svg)](https://doi.org/10.5281/zenodo.25542622)
 [![Dependencies](https://img.shields.io/badge/Dependencies-Init--only-brightgreen.svg)](DecidingPurityUndecidable.lean)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Unsolved Science PR #4996](https://img.shields.io/badge/Unsolved%20Science-PR%20%234996-purple.svg)](https://github.com/Okidoki9903/unsolved-science/pull/4996)
@@ -42,3 +42,9 @@ Consequently:
 lean DecidingPurityUndecidable.lean
 python3 verify_all.py
 ```
+
+## Citation
+
+- **Version DOI (`v1.0.0`):** [10.5281/zenodo.25542622](https://doi.org/10.5281/zenodo.25542622)
+- **Concept DOI (all versions):** [10.5281/zenodo.25542621](https://doi.org/10.5281/zenodo.25542621)
+- **Zenodo Record:** https://zenodo.org/record/25542622
